@@ -1,0 +1,22 @@
+UPSM ICU Medicine Locker - Setup
+
+1. Upload/import "list of medicine.xlsx" into Google Sheets. Keep the sheet tab name as Medicines.
+2. In that Google Sheet, open Extensions > Apps Script.
+3. Replace the editor contents with Code.gs from this folder and Save.
+4. Click Deploy > Manage deployments > Edit (pencil) > select New version > Deploy.
+   If there is no deployment, choose Deploy > New deployment > Web app.
+   Execute as: Me
+   Who has access: Anyone
+5. Copy the Web app URL and replace GOOGLE_SHEETS_API at the top of script.js with that URL.
+6. Upload index.html, script.js and style.css to the same web hosting folder.
+
+The app's medicine form now matches the workbook columns:
+TABLET/INJECTION, Name of Medicine, Box Number, Total Amount, Expired date.
+Admin Add, Update and Delete operations write to the Google Sheet. Export the Google Sheet
+as Microsoft Excel (.xlsx) whenever you need a local Excel copy.
+
+Admin ID: UPSMADMIN
+Admin Password: ICU@2026#
+
+Important: the browser cannot silently overwrite an .xlsx file stored on a visitor's
+computer. Google Sheets is the shared online source; download as .xlsx for an Excel copy.
